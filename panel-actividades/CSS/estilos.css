@@ -1,0 +1,141 @@
+
+/* ESTILOS GENERALES */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-principal: #1d4ed8;
+  --color-texto: #172033;
+  --color-borde: #cbd5e1;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--color-texto);
+  line-height: 1.5;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+/* LISTA DE TAREAS CON GRID */
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+li.tarea {
+    background-color: #f8fafc;
+    padding: 20px;
+    border: 1px solid #dbe3ee;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+li.tarea:hover {
+    background-color: #eaf1ff;
+    border-color: #2563eb;
+    transform: translateY(-3px);
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+/* ESTILO FOCUS */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+    border-color: #2563eb;
+}
+
+/* BOTON */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* MEDIA QUERY */
+@media (min-width: 768px) {
+    body {
+        padding: 40px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+}
