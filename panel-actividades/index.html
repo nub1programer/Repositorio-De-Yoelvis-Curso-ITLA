@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,43 +8,43 @@
     <title>Panel de Actividades</title>
 </head>
 <body>
+
     <header>
-  <h1>Panel de Actividades</h1>
-</header>
+        <h1>Panel de Actividades</h1>
+    </header>
 
-<main>
-  <section>
-    <h2>Para hoy:</h2>
-    <ul>
-      <li class="tarea">Estudiar programación</li>
-      <li class="tarea">Practicar ejercicios de programación</li>
-      <li class="tarea">Hacer la tarea de matemáticas</li>
-      <li class="tarea">Leer un capitulo del libro</li>
-       
-    </ul>
-  </section>
-  
-  <section>
-    <h2>Nueva tarea</h2>
-    <form>
-      <label for="titulo">Título de la tarea</label>
-      <input type="text" id="titulo" required maxlength="80">
-        <br>
-      <label for="prioridad">Prioridad</label>
-      <select id="prioridad">
-        <option>baja</option>
-        <option>media</option>
-        <option>alta</option>
-      </select>
+    <main>
+        <section>
+            <h2>Para hoy:</h2>
+            <ul id="lista-tareas">
+            </ul>
+        </section>
 
-      <button>Crear tarea</button>
-    </form>
-  </section>
-</main>
+        <section>
+            <h2>Nueva tarea</h2>
 
-<footer>
-  <p>Hecho por Yoelvis Vicente, usando HTML, CSS y JavaScript.</p>
-</footer>
-<script src="JS/app.js"></script>
+            <form id="form-tarea">
+                <label for="titulo">Título de la tarea</label>
+                <input type="text" id="titulo" required maxlength="80">
+
+                <label for="prioridad">Prioridad</label>
+                <select id="prioridad">
+                    <option value="baja">Baja</option>
+                    <option value="media">Media</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <button type="submit">Crear tarea</button>
+            </form>
+
+            <p id="aviso"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho por Yoelvis Vicente, usando HTML, CSS y JavaScript.</p>
+    </footer>
+
+    <script src="JS/app.js"></script>
 </body>
 </html>

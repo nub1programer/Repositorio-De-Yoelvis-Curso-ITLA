@@ -1,0 +1,22 @@
+[
+    {
+        "titulo": "Estudiar programación",
+        "prioridad": "alta",
+        "estado": "pendiente"
+    },
+    {
+        "titulo": "Practicar ejercicios de programación",
+        "prioridad": "media",
+        "estado": "pendiente"
+    },
+    {
+        "titulo": "Hacer la tarea de matemáticas",
+        "prioridad": "baja",
+        "estado": "pendiente"
+    },
+    {
+        "titulo": "Leer un capitulo del libro",
+        "prioridad": "media",
+        "estado": "completada"
+    }
+]
